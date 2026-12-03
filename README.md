@@ -18,39 +18,25 @@ Ingeniero en Software en aprendizaje continuo, apasionado por la innovación y p
 
 ### 🛠️ Tecnologías
 
-**Frontend**<br/>
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Sass](https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white)
-
-**Backend**<br/>
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-**Mobile**<br/>
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-
-**Herramientas**<br/>
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+| | |
+|---|---|
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,angular,ts,js,html,css,sass,bootstrap" alt="React, Next.js, Angular, TypeScript, JavaScript, HTML, CSS, Sass, Bootstrap"/> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,graphql,python,mongodb,firebase" alt="Node.js, GraphQL, Python, MongoDB, Firebase"/> |
+| **Mobile** | <img src="https://skillicons.dev/icons?i=flutter,dart" alt="Flutter, Dart"/> |
+| **Herramientas** | <img src="https://skillicons.dev/icons?i=git,github,vercel,vite" alt="Git, GitHub, Vercel, Vite"/> |
 
 ### 🚀 Proyectos destacados
 
-| Proyecto | Descripción | Stack |
-|---|---|---|
-| [Multi Quiz](https://github.com/aveliz12/multi_quiz) · [demo](https://multi-quiz-three.vercel.app) | App de preguntas y respuestas | JavaScript |
-| [Pokédex](https://github.com/aveliz12/pokedex_react) | Pokédex consumiendo la PokeAPI | React · TypeScript |
-| [Pico y Placa](https://github.com/aveliz12/pico_placa_app) | Code challenge: verificador de pico y placa | TypeScript |
-| [Envoltorio GraphQL de Twitch](https://github.com/aveliz12/envoltorio_graphql_twitch) | Capa GraphQL sobre la API REST de Twitch (tesis) | Node.js · GraphQL |
-| [Portafolio](https://github.com/aveliz12/portafolio-app) | Mi portafolio personal | React · TypeScript |
-| [Blog con Next.js](https://github.com/aveliz12/nextjs-blog) · [demo](https://nextjs-blog-aveliz12.vercel.app) | Blog estático con Next.js | Next.js |
+| | Proyecto | Descripción | Stack |
+|:-:|---|---|---|
+| 📊 | **[CRM — Frontend](https://github.com/aveliz12/crm_frontend)** | Sistema de gestión de clientes, productos y pedidos, con gráficas de mejores clientes y vendedores | <img src="https://skillicons.dev/icons?i=nextjs,react,graphql&perline=3" height="32" alt="Next.js, React, GraphQL"/> |
+| 🗄️ | **[CRM — Backend GraphQL](https://github.com/aveliz12/crmgraphql_backend)** | API GraphQL del CRM con autenticación JWT y MongoDB | <img src="https://skillicons.dev/icons?i=nodejs,graphql,mongodb&perline=3" height="32" alt="Node.js, GraphQL, MongoDB"/> |
+| 🎮 | **[Envoltorio GraphQL de Twitch](https://github.com/aveliz12/envoltorio_graphql_twitch)** | Capa GraphQL sobre la API REST de Twitch (proyecto de tesis) | <img src="https://skillicons.dev/icons?i=nodejs,graphql&perline=3" height="32" alt="Node.js, GraphQL"/> |
+| ❓ | **[Multi Quiz](https://github.com/aveliz12/multi_quiz)** · [🔗 demo](https://multi-quiz-three.vercel.app) | App de cuestionarios con Firebase | <img src="https://skillicons.dev/icons?i=nextjs,firebase,bootstrap&perline=3" height="32" alt="Next.js, Firebase, Bootstrap"/> |
+| 🔴 | **[Pokédex](https://github.com/aveliz12/pokedex_react)** | Pokédex con React Router y Bootstrap | <img src="https://skillicons.dev/icons?i=react,ts,bootstrap&perline=3" height="32" alt="React, TypeScript, Bootstrap"/> |
+| 🚗 | **[Pico y Placa](https://github.com/aveliz12/pico_placa_app)** | Code challenge: verificador de pico y placa, con tests en Vitest | <img src="https://skillicons.dev/icons?i=react,ts,vite&perline=3" height="32" alt="React, TypeScript, Vite"/> |
+| 💼 | **[Portafolio](https://github.com/aveliz12/portafolio-app)** | Mi portafolio personal | <img src="https://skillicons.dev/icons?i=react,ts,bootstrap&perline=3" height="32" alt="React, TypeScript, Bootstrap"/> |
+| 📝 | **[Blog con Next.js](https://github.com/aveliz12/nextjs-blog)** · [🔗 demo](https://nextjs-blog-aveliz12.vercel.app) | Blog estático con Next.js | <img src="https://skillicons.dev/icons?i=nextjs,react&perline=3" height="32" alt="Next.js, React"/> |
 
 ---
 
