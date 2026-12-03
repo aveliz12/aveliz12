@@ -18,12 +18,17 @@ Ingeniero en Software en aprendizaje continuo, apasionado por la innovación y p
 
 ### 🛠️ Tecnologías
 
-| | |
-|---|---|
-| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,angular,ts,js,html,css,sass,bootstrap" alt="React, Next.js, Angular, TypeScript, JavaScript, HTML, CSS, Sass, Bootstrap"/> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,graphql,python,mongodb,firebase" alt="Node.js, GraphQL, Python, MongoDB, Firebase"/> |
-| **Mobile** | <img src="https://skillicons.dev/icons?i=flutter,dart" alt="Flutter, Dart"/> |
-| **Herramientas** | <img src="https://skillicons.dev/icons?i=git,github,vercel,vite" alt="Git, GitHub, Vercel, Vite"/> |
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,angular,ts,js,html,css,sass,bootstrap&perline=9" alt="React, Next.js, Angular, TypeScript, JavaScript, HTML, CSS, Sass, Bootstrap"/>
+
+**Backend**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,graphql,python,mongodb,firebase&perline=9" alt="Node.js, GraphQL, Python, MongoDB, Firebase"/>
+
+**Mobile**<br/>
+<img src="https://skillicons.dev/icons?i=flutter,dart&perline=9" alt="Flutter, Dart"/>
+
+**Herramientas**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,vercel,vite&perline=9" alt="Git, GitHub, Vercel, Vite"/>
 
 ### 🚀 Proyectos destacados
 
