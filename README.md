@@ -2,6 +2,7 @@
 <p align="center"><b>Ingeniero en Software · Desarrollador Full Stack & Mobile</b><br/>📍 Imbabura, Ecuador</p>
 
 <p align="center">
+  <a href="https://aveliz12.github.io/portafolio-app/"><img src="https://img.shields.io/badge/Portafolio-F0B93A?style=for-the-badge&logo=googlechrome&logoColor=0E1822" alt="Portafolio"/></a>
   <a href="https://www.linkedin.com/in/alexander-v%C3%A9liz-917538227/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
 
