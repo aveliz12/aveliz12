@@ -34,14 +34,14 @@ Ingeniero en Software en aprendizaje continuo, apasionado por la innovación y p
 
 | | Proyecto | Descripción | Stack |
 |:-:|---|---|---|
-| 📊 | **[CRM — Frontend](https://github.com/aveliz12/crm_frontend)** | Sistema de gestión de clientes, productos y pedidos, con gráficas de mejores clientes y vendedores | <img src="https://skillicons.dev/icons?i=nextjs,react,graphql&perline=3" width="105" alt="Next.js, React, GraphQL"/> |
-| 🗄️ | **[CRM — Backend GraphQL](https://github.com/aveliz12/crmgraphql_backend)** | API GraphQL del CRM con autenticación JWT y MongoDB | <img src="https://skillicons.dev/icons?i=nodejs,graphql,mongodb&perline=3" width="105" alt="Node.js, GraphQL, MongoDB"/> |
-| 🎮 | **[Envoltorio GraphQL de Twitch](https://github.com/aveliz12/envoltorio_graphql_twitch)** | Capa GraphQL sobre la API REST de Twitch (proyecto de tesis) | <img src="https://skillicons.dev/icons?i=nodejs,graphql&perline=3" width="68" alt="Node.js, GraphQL"/> |
-| ❓ | **[Multi Quiz](https://github.com/aveliz12/multi_quiz)** · [🔗 demo](https://multi-quiz-three.vercel.app) | App de cuestionarios con Firebase | <img src="https://skillicons.dev/icons?i=nextjs,firebase,bootstrap&perline=3" width="105" alt="Next.js, Firebase, Bootstrap"/> |
-| 🔴 | **[Pokédex](https://github.com/aveliz12/pokedex_react)** | Pokédex con React Router y Bootstrap | <img src="https://skillicons.dev/icons?i=react,ts,bootstrap&perline=3" width="105" alt="React, TypeScript, Bootstrap"/> |
-| 🚗 | **[Pico y Placa](https://github.com/aveliz12/pico_placa_app)** | Code challenge: verificador de pico y placa, con tests en Vitest | <img src="https://skillicons.dev/icons?i=react,ts,vite&perline=3" width="105" alt="React, TypeScript, Vite"/> |
-| 💼 | **[Portafolio](https://github.com/aveliz12/portafolio-app)** | Mi portafolio personal | <img src="https://skillicons.dev/icons?i=react,ts,bootstrap&perline=3" width="105" alt="React, TypeScript, Bootstrap"/> |
-| 📝 | **[Blog con Next.js](https://github.com/aveliz12/nextjs-blog)** · [🔗 demo](https://nextjs-blog-aveliz12.vercel.app) | Blog estático con Next.js | <img src="https://skillicons.dev/icons?i=nextjs,react&perline=3" width="68" alt="Next.js, React"/> |
+| 📊 | **[CRM — Frontend](https://github.com/aveliz12/crm_frontend)** | Sistema de gestión de clientes, productos y pedidos, con gráficas de mejores clientes y vendedores | <img src="https://skillicons.dev/icons?i=nextjs,react,graphql&perline=3" width="80" alt="Next.js, React, GraphQL"/> |
+| 🗄️ | **[CRM — Backend GraphQL](https://github.com/aveliz12/crmgraphql_backend)** | API GraphQL del CRM con autenticación JWT y MongoDB | <img src="https://skillicons.dev/icons?i=nodejs,graphql,mongodb&perline=3" width="80" alt="Node.js, GraphQL, MongoDB"/> |
+| 🎮 | **[Envoltorio GraphQL de Twitch](https://github.com/aveliz12/envoltorio_graphql_twitch)** | Capa GraphQL sobre la API REST de Twitch (proyecto de tesis) | <img src="https://skillicons.dev/icons?i=nodejs,graphql&perline=3" width="52" alt="Node.js, GraphQL"/> |
+| ❓ | **[Multi Quiz](https://github.com/aveliz12/multi_quiz)** · [🔗 demo](https://multi-quiz-three.vercel.app) | App de cuestionarios con Firebase | <img src="https://skillicons.dev/icons?i=nextjs,firebase,bootstrap&perline=3" width="80" alt="Next.js, Firebase, Bootstrap"/> |
+| 🔴 | **[Pokédex](https://github.com/aveliz12/pokedex_react)** | Pokédex con React Router y Bootstrap | <img src="https://skillicons.dev/icons?i=react,ts,bootstrap&perline=3" width="80" alt="React, TypeScript, Bootstrap"/> |
+| 🚗 | **[Pico y Placa](https://github.com/aveliz12/pico_placa_app)** | Code challenge: verificador de pico y placa, con tests en Vitest | <img src="https://skillicons.dev/icons?i=react,ts,vite&perline=3" width="80" alt="React, TypeScript, Vite"/> |
+| 💼 | **[Portafolio](https://github.com/aveliz12/portafolio-app)** | Mi portafolio personal | <img src="https://skillicons.dev/icons?i=react,ts,bootstrap&perline=3" width="80" alt="React, TypeScript, Bootstrap"/> |
+| 📝 | **[Blog con Next.js](https://github.com/aveliz12/nextjs-blog)** · [🔗 demo](https://nextjs-blog-aveliz12.vercel.app) | Blog estático con Next.js | <img src="https://skillicons.dev/icons?i=nextjs,react&perline=3" width="52" alt="Next.js, React"/> |
 
 ---
 
